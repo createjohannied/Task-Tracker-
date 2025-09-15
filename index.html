@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  
+  <title>Task Tracker</title>
+</head>
+
+
+<body>
+  <div class="container">
+
+    <h1>Task Tracker</h1>
+
+    <form id="taskForm">
+      <!-- Task form inputs go here -->
+    
+    <!-- label for task name -->
+    <label for = "taskName"> Task Name: </label><br>
+
+    <!-- input single line of text -->
+    <input type="text" id="taskName" name="taskName"><br>
+
+    <!-- label for task desc. -->
+    <label for="taskDescription">Task Description:</label><br>
+
+    <!-- textarea are for more lines of text for description -->
+    <textarea id="taskDescription" name="taskDescription" ></textarea><br>
+
+    <!-- label for task deadline -->
+    <label for="taskDeadline">Task Deadline:</label><br>
+    
+    <!-- input for task deadline -->
+    <input type="date" id="taskDeadline" name="taskDeadline"><br>
+
+    <!-- Button to submit text -->
+    <button type="submit">Add Task</button>
+
+    </form>
+
+
+    <table id="taskTable">
+      <!-- Task table content here -->
+
+    </table>
+
+  </div>
+
+  <script src="script.js"></script>
+
+
+
+
+
+
+
+  
+</body>
+</html>
